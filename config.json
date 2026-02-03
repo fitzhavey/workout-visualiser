@@ -1,0 +1,13 @@
+{
+  "user": {
+    "bodyweight": 190,
+    "bodyweightUnit": "lbs"
+  },
+  "pool": {
+    "length": 25,
+    "lengthUnit": "m"
+  },
+  "animation": {
+    "defaultSpeed": 2.0
+  }
+}

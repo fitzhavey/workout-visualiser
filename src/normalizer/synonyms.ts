@@ -1,0 +1,135 @@
+// Synonym mappings for exercise normalization
+
+// Plurals to singular (applied during normalization)
+export const PLURAL_TO_SINGULAR: Record<string, string> = {
+  curls: 'curl',
+  rows: 'row',
+  presses: 'press',
+  raises: 'raise',
+  pulldowns: 'pulldown',
+  pushups: 'pushup',
+  pullups: 'pullup',
+  squats: 'squat',
+  lunges: 'lunge',
+  extensions: 'extension',
+  flies: 'fly',
+  flyes: 'fly',
+  shrugs: 'shrug',
+  dips: 'dip',
+  crunches: 'crunch',
+  twists: 'twist',
+  kicks: 'kick',
+  swings: 'swing',
+}
+
+// Common exercise name variations
+export const EXERCISE_SYNONYMS: Record<string, string> = {
+  'lat pulldown': 'lat pulldown',
+  'lat pull down': 'lat pulldown',
+  'lateral pulldown': 'lat pulldown',
+  'bicep curl': 'bicep curl',
+  'biceps curl': 'bicep curl',
+  'hammer curl': 'hammer curl',
+  'incline row': 'incline row',
+  'incline rows': 'incline row',
+  'cable row': 'cable row',
+  'seated row': 'seated row',
+  'bent over row': 'bent over row',
+  'bench press': 'bench press',
+  'flat bench': 'bench press',
+  'incline bench': 'incline bench press',
+  'incline press': 'incline bench press',
+  'overhead press': 'overhead press',
+  'shoulder press': 'overhead press',
+  'military press': 'overhead press',
+  'ohp': 'overhead press',
+  'leg press': 'leg press',
+  'leg extension': 'leg extension',
+  'leg curl': 'leg curl',
+  'hamstring curl': 'leg curl',
+  'calf raise': 'calf raise',
+  'calf raises': 'calf raise',
+  'tricep extension': 'tricep extension',
+  'triceps extension': 'tricep extension',
+  'tricep pushdown': 'tricep pushdown',
+  'skull crusher': 'skull crusher',
+  'skull crushers': 'skull crusher',
+  'face pull': 'face pull',
+  'face pulls': 'face pull',
+  'lateral raise': 'lateral raise',
+  'side raise': 'lateral raise',
+  'front raise': 'front raise',
+  'rear delt fly': 'rear delt fly',
+  'reverse fly': 'rear delt fly',
+  'chest fly': 'chest fly',
+  'pec fly': 'chest fly',
+  'romanian deadlift': 'romanian deadlift',
+  'rdl': 'romanian deadlift',
+  'deadlift': 'deadlift',
+  'squat': 'squat',
+  'back squat': 'back squat',
+  'front squat': 'front squat',
+  'goblet squat': 'goblet squat',
+  'leg raise': 'leg raise',
+  'hanging leg raise': 'hanging leg raise',
+  'plank': 'plank',
+  'russian twist': 'russian twist',
+  'ab crunch': 'crunch',
+  'crunch': 'crunch',
+}
+
+// Group keys - maps canonical names to broader exercise groups
+export const GROUP_MAPPINGS: Record<string, string> = {
+  'bicep curl': 'bicep curl',
+  'hammer curl': 'bicep curl',
+  'preacher curl': 'bicep curl',
+  'concentration curl': 'bicep curl',
+  
+  'lat pulldown': 'lat pulldown',
+  
+  'cable row': 'row',
+  'incline row': 'row',
+  'seated row': 'row',
+  'bent over row': 'row',
+  'pendlay row': 'row',
+  't bar row': 'row',
+  
+  'bench press': 'bench press',
+  'incline bench press': 'bench press',
+  'decline bench press': 'bench press',
+  
+  'overhead press': 'overhead press',
+  
+  'tricep extension': 'tricep',
+  'tricep pushdown': 'tricep',
+  'skull crusher': 'tricep',
+  
+  'lateral raise': 'shoulder raise',
+  'front raise': 'shoulder raise',
+  'rear delt fly': 'shoulder raise',
+  
+  'squat': 'squat',
+  'back squat': 'squat',
+  'front squat': 'squat',
+  'goblet squat': 'squat',
+  
+  'deadlift': 'deadlift',
+  'romanian deadlift': 'deadlift',
+  'sumo deadlift': 'deadlift',
+  
+  'leg press': 'leg press',
+  'leg extension': 'leg extension',
+  'leg curl': 'leg curl',
+  'calf raise': 'calf raise',
+  
+  'chest fly': 'chest fly',
+  
+  'face pull': 'face pull',
+  
+  'leg raise': 'leg raise',
+  'hanging leg raise': 'leg raise',
+  
+  'crunch': 'abs',
+  'russian twist': 'abs',
+  'plank': 'abs',
+}
